@@ -1,0 +1,19 @@
+{
+"name": "SwarSynth Studio Pro v3.0",
+"short_name": "SwarSynth Pro",
+"description": "Zero-dependency Web Audio multi-instrument workstation with Piano, Harmonium, Rhodes, Poly Synth, Santoor, Bansuri, Tanpura, and Tabla.",
+"start_url": "./index.html",
+"display": "standalone",
+"orientation": "any",
+"background_color": "#06080d",
+"theme_color": "#06080d",
+"categories": ["music", "entertainment", "utilities"],
+"icons": [
+{
+"src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%2306080d'/%3E%3Crect x='32' y='32' width='448' height='448' rx='88' fill='none' stroke='%2306b6d4' stroke-width='24'/%3E%3Ctext x='256' y='344' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='224' fill='%2306b6d4'%3ES%3C/text%3E%3C/svg%3E",
+"sizes": "512x512",
+"type": "image/svg+xml",
+"purpose": "any maskable"
+}
+]
+}
